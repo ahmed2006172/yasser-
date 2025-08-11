@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>صفحة رحلة الأربعين — التنظيم</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #fff9f0;
+        --card: #ffffff;
+        --accent: #ff7a59;
+        --muted: #6b6b6b;
+        --green: #3bb273;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Cairo", sans-serif;
+        background: linear-gradient(180deg, var(--bg), #fff);
+        color: #222;
+        padding: 18px;
+        line-height: 1.4;
+      }
+      .container {
+        max-width: 920px;
+        margin: 0 auto;
+      }
+      header {
+        display: flex;
+        gap: 18px;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .title {
+        display: flex;
+        flex-direction: column;
+      }
+      h1 {
+        margin: 0;
+        font-size: 20px;
+        color: var(--accent);
+      }
+      p.small {
+        margin: 6px 0;
+        color: var(--muted);
+      }
+
+      .card {
+        background: var(--card);
+        border-radius: 14px;
+        padding: 14px;
+        margin-top: 14px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 320px;
+        gap: 14px;
+      }
+      @media (max-width: 800px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .meta b {
+        display: block;
+      }
+      .meta .times {
+        margin-top: 8px;
+      }
+      ul.items {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 10px;
+      }
+      .item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px dashed #eee;
+      }
+      .item .left {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .dot {
+        width: 44px;
+        height: 44px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, var(--accent), #ffb399);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: 700;
+      }
+      .item h3 {
+        margin: 0;
+        font-size: 16px;
+      }
+      .comment {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      button.claim {
+        padding: 8px 12px;
+        border-radius: 10px;
+        border: 0;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button.claim[disabled] {
+        background: #ddd;
+        cursor: not-allowed;
+      }
+      .claimedTag {
+        background: var(--green);
+        color: #fff;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-weight: 600;
+      }
+      .footer {
+        margin-top: 12px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      .sponsors {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .sponsor {
+        background: #fff3e8;
+        padding: 8px 12px;
+        border-radius: 999px;
+        color: var(--accent);
+        font-weight: 600;
+      }
+
+      .note {
+        background: #fff8f5;
+        padding: 10px;
+        border-radius: 8px;
+        border-left: 4px solid var(--accent);
+        margin-top: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="title">
+          <h1>رحلة الأربعين — تنظيم ومتابعة الحاجات</h1>
+          <p class="small">
+            خلّوا كل واحد يختار حاجة ويحط اسمه — الحاجة المتحجزة متبقاش متاحة
+            للتانيين
+          </p>
+        </div>
+        <div class="sponsors">
+          <div class="sponsor">الراعي: الانج خالد تامر</div>
+          <div class="sponsor">الراعي: الانج احمد شعيره</div>
+          <div class="sponsor">الراعي الكبير و المصمم الانج احمد ياسر</div>
+        </div>
+      </header>
+
+      <div class="grid">
+        <div>
+          <div class="card meta">
+            <h2 style="margin: 0 0 6px 0">مواعيد الرحلة</h2>
+            <div class="times">
+              <b>⏳ التجميع: 12:00 منتصف الليل</b>
+              <b>🚐 التحرك: 12:30 منتصف الليل</b>
+              <p class="small">
+                مكان البداية: جامع الأربعين — الرحلة قدام شارع السيد فتحي
+                العربيه
+              </p>
+            </div>
+
+            <div class="note">
+              <strong>تعليمات مهمة:</strong>
+              <ol style="padding-left: 14px; margin: 8px 0 0 0">
+                <li>🪪 كل واحد معاه بطاقته (إثبات شخصية).</li>
+                <li>🎯 الالتزام بالمواعيد ضروري، مفيش انتظار.</li>
+                <li>🧃 كل واحد مسؤول عن حاجة علشان مفيش نقص.</li>
+              </ol>
+            </div>
+
+            <p class="footer">
+              📞 للتأكيد أو استفسار: راسل الانج احمد على الخاص.
+            </p>
+          </div>
+
+          <div class="card" style="margin-top: 12px">
+            <h2 style="margin: 0 0 10px">قائمة الحاجات المطلوبة</h2>
+            <ul id="itemsList" class="items"></ul>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3 style="margin: 0 0 8px">طريقة الاستخدام</h3>
+            <p class="small">
+              اضغط "أنا هجيبها"، اكتب اسمك (مثلاً: الانج احمد)، بعدين الحاجة
+              هتتقفل ومش هتتبقى متاحة لحد تاني. البيانات بتتهيأ في جهازك
+              باستخدام localStorage.
+            </p>
+            <p class="small" style="margin-top: 10px">
+              لو عايز تفرّغ الحاجات أو تبدأ من جديد اضغط
+              <button
+                id="resetBtn"
+                style="
+                  padding: 6px 8px;
+                  border-radius: 8px;
+                  border: 0;
+                  background: #eee;
+                  cursor: pointer;
+                "
+              >
+                فرّغ الكل
+              </button>
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <script>
+      // البيانات الابتدائية — من كلامك
+      const DEFAULT_ITEMS = [
+        {
+          id: 1,
+          title: "شريط شيشة أو فحم",
+          comment: "",
+          claimed: false,
+          by: "",
+        },
+        {
+          id: 2,
+          title: "قزايز ميه كفاية للجميع",
+          comment: "",
+          claimed: false,
+          by: "",
+        },
+        {
+          id: 3,
+          title: "حاجات خفيفة (مقرمشات، لب، بسكوت)",
+          comment: "",
+          claimed: false,
+          by: "",
+        },
+        {
+          id: 4,
+          title: "مفرش أو فرشة للقاعدة",
+          comment: "",
+          claimed: false,
+          by: "",
+        },
+        {
+          id: 5,
+          title: "سماعة بلوتوث أو كاسيت",
+          comment: "",
+          claimed: false,
+          by: "",
+        },
+        {
+          id: 6,
+          title: "ولاعة/كابينة/أدوات الشيشة",
+          comment: "",
+          claimed: false,
+          by: "",
+        },
+        {
+          id: 7,
+          title: "كيس زبالة للنظافة",
+          comment: "",
+          claimed: false,
+          by: "",
+        },
+      ];
+
+      const STORAGE_KEY = "trip_ahmed_items_v1";
+
+      function save(items) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+      }
+      function load() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return DEFAULT_ITEMS.slice();
+          const parsed = JSON.parse(raw);
+          // ensure backward compatibility
+          if (!Array.isArray(parsed)) return DEFAULT_ITEMS.slice();
+          return parsed;
+        } catch (e) {
+          console.error("load err", e);
+          return DEFAULT_ITEMS.slice();
+        }
+      }
+
+      let items = load();
+
+      const itemsList = document.getElementById("itemsList");
+
+      function render() {
+        itemsList.innerHTML = "";
+        items.forEach((it, idx) => {
+          const li = document.createElement("li");
+          li.className = "item";
+          const left = document.createElement("div");
+          left.className = "left";
+          const dot = document.createElement("div");
+          dot.className = "dot";
+          dot.textContent = it.id;
+          const meta = document.createElement("div");
+          const h3 = document.createElement("h3");
+          h3.textContent = it.title;
+          const c = document.createElement("div");
+          c.className = "comment";
+          c.textContent = it.claimed ? `المحجوز: ${it.by}` : "متاح";
+          meta.appendChild(h3);
+          meta.appendChild(c);
+          left.appendChild(dot);
+          left.appendChild(meta);
+
+          const right = document.createElement("div");
+          if (it.claimed) {
+            const tag = document.createElement("div");
+            tag.className = "claimedTag";
+            tag.textContent = "متحجّز";
+            right.appendChild(tag);
+          } else {
+            const btn = document.createElement("button");
+            btn.className = "claim";
+            btn.textContent = "أنا هجيبها";
+            btn.onclick = () => claimItem(idx);
+            right.appendChild(btn);
+          }
+
+          li.appendChild(left);
+          li.appendChild(right);
+          itemsList.appendChild(li);
+        });
+      }
+
+      function claimItem(index) {
+        const it = items[index];
+        if (it.claimed) {
+          alert("الحاجة دي اتحجزت خلاص.");
+          return;
+        }
+        const name = prompt("اكتب اسمك (مثال: الانج احمد) علشان يتم الحجز:");
+        if (!name) {
+          alert("محتاج اسم عشان نحجز");
+          return;
+        }
+        // basic cleanup
+        const clean = name.trim();
+        if (clean.length < 2) {
+          alert("اكتب اسم واضح");
+          return;
+        }
+        // mark as claimed
+        items[index] = { ...it, claimed: true, by: clean };
+        save(items);
+        render();
+      }
+
+      // reset all (clear storage and restore defaults)
+      document.getElementById("resetBtn").addEventListener("click", () => {
+        if (!confirm("عايز تمسح كل الحاجات والاعداد يرجع زي الاول؟")) return;
+        localStorage.removeItem(STORAGE_KEY);
+        items = DEFAULT_ITEMS.slice();
+        save(items);
+        render();
+      });
+
+      // initial render
+      render();
+    </script>
+  </body>
+</html>
